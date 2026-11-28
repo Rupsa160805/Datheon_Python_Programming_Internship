@@ -7,7 +7,7 @@ This repository contains two Tasks:
 
 ---
 
-## 📌 Tasks
+##  TASKS
 
 ### 1. Hangman Game Word Guessing Game (Console)
 
