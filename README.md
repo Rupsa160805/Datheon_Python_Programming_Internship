@@ -124,8 +124,3 @@ Through these projects, I explored:
 - Improving logical thinking and debugging skills.
 - Organizing projects into modular and maintainable structures.
 
----
-
-Developed as part of my journey in learning Python programming and building practical projects.
-
-**Thank you for visiting this repository!** ⭐
