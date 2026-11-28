@@ -54,7 +54,7 @@ A simple command-line chatbot that provides predefined responses based on user q
 
 ---
 
-## 🛠️ Technologies Used
+##  Technologies Used
 
 - **Programming Language:** Python 3
 - **Libraries:** `random`, `json`, `re`
@@ -63,7 +63,7 @@ A simple command-line chatbot that provides predefined responses based on user q
 
 ---
 
-## 📂 Repository Structure
+##  Repository Structure
 
 ```text
 Datheon_Python_Programming_Internship/
@@ -81,7 +81,7 @@ Datheon_Python_Programming_Internship/
 
 ---
 
-## 🚀 How to Run
+##  How to Run?
 
 ### Prerequisites
 - Python 3 installed on your system.
@@ -91,7 +91,7 @@ Datheon_Python_Programming_Internship/
 
 ```bash
 git clone <your-repository-url>
-cd Python-Mini-Projects
+cd Datheon_Python_Programming_Internship
 ```
 
 ### Run Hangman Game
@@ -112,7 +112,7 @@ Make sure the supporting `words.txt` and `sample_faq.json` files are present in 
 
 ---
 
-## 🎯 Learning Outcomes
+##  Learning Outcomes
 
 Through these projects, I explored:
 
