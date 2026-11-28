@@ -1,18 +1,15 @@
 # Datheon_Python_Programming_Internship
-# Python Mini Projects 🐍
 
-A collection of beginner-friendly Python projects developed to strengthen programming fundamentals, logical thinking, and problem-solving skills.
-
-This repository contains two interactive Python projects:
+This repository contains two Tasks:
 
 1. **Hangman Game** – A word-guessing game where players try to identify a hidden word by guessing letters before running out of attempts.
 2. **Rule-Based Chatbot** – A simple chatbot that responds to user queries using predefined FAQs, keyword matching, and basic text processing.
 
 ---
 
-## 📌 Projects
+## 📌 Tasks
 
-### 1. Hangman Game 🎮
+### 1. Hangman Game Word Guessing Game (Console)
 
 A command-line word-guessing game built using Python.
 
@@ -32,7 +29,7 @@ A command-line word-guessing game built using Python.
 - String manipulation
 - User input handling
 
-### 2. Rule-Based Chatbot 🤖
+### 2. Rule-Based Interactive Terminal Chatbot 
 
 A simple command-line chatbot that provides predefined responses based on user queries.
 
