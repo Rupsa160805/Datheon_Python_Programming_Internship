@@ -34,7 +34,7 @@ A command-line word-guessing game built using Python.
 A simple command-line chatbot that provides predefined responses based on user queries.
 
 **Features:**
-- Uses an external JSON file 'simple_faq.json' to store FAQs.
+- Uses an external JSON file `simple_faq.json` to store FAQs.
 - Keyword-based query matching.
 - Text normalization for better matching.
 - Regex for text processing.
