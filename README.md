@@ -108,8 +108,6 @@ cd Chatbot
 python chatbot.py
 ```
 
-Make sure the supporting `words.txt` and `sample_faq.json` files are present in their respective folders.
-
 ---
 
 ##  Learning Outcomes
