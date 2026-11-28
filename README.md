@@ -2,14 +2,14 @@
 
 This repository contains two Tasks:
 
-1. **Hangman Word Guessing Game (Console) ** – A word-guessing game where players try to identify a hidden word by guessing letters before running out of attempts.
+1. **Hangman Word Guessing Game (Console)** – A word-guessing game where players try to identify a hidden word by guessing letters before running out of attempts.
 2. **Rule-Based Interactive Terminal Chatbot** – A simple chatbot that responds to user queries using predefined FAQs, keyword matching, and basic text processing.
 
 ---
 
 ##  TASKS
 
-###  1. Hangman Game Word Guessing Game (Console)
+### 1. Hangman Game Word Guessing Game (Console)
 
 A command-line word-guessing game built using Python.
 
