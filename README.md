@@ -9,7 +9,7 @@ This repository contains two Tasks:
 
 ##  TASKS
 
-### 1. Hangman Game Word Guessing Game (Console)
+###  1. Hangman Game Word Guessing Game (Console)
 
 A command-line word-guessing game built using Python.
 
